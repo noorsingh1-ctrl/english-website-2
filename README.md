@@ -1,5 +1,5 @@
 # WE ARE THE WEATHER.
-### Website #1 — Shourya · Climate Change & Youth Activism
+### Website #1 — Noor · Climate Change & Youth Activism
 
 An original, responsive, single-page digital editorial experience for a Year 10 English multimodality project. **No npm install, account, database, API key, build command, or admin rights are needed.** Upload the complete contents of this folder to a GitHub repository and deploy.
 
